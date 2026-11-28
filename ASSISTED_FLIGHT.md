@@ -58,7 +58,7 @@ WebSocket ownership, and ACK behavior.
   altitude PID is disconnected and existing failsafe landing takes control.
 - Manual flight remains available when VL53L0X is absent.
 
-## Wire protocol
+## ESPFlight Protocol (EFP) — wire messages
 
 Application -> firmware:
 
