@@ -36,7 +36,7 @@ ESPFlight Firmware is the open-source flight-control core of ESPFlight. It handl
     </tr>
     <tr>
       <td><strong>Flight functions</strong></td>
-      <td>Takeoff · Landing · Optional altitude-assisted flight</td>
+      <td>Optional sensor-assisted Takeoff · Altitude Hold · Landing</td>
     </tr>
     <tr>
       <td><strong>Safety</strong></td>
@@ -44,7 +44,7 @@ ESPFlight Firmware is the open-source flight-control core of ESPFlight. It handl
     </tr>
     <tr>
       <td><strong>Communication</strong></td>
-      <td>Wi-Fi · UDP discovery · WebSocket control interface · Protocol 2</td>
+      <td>Wi-Fi · UDP discovery · WebSocket control interface · ESPFlight Protocol (EFP)</td>
     </tr>
     <tr>
       <td><strong>Telemetry & setup</strong></td>
@@ -84,7 +84,9 @@ Open `espflight.ino` in the Arduino IDE, select the correct ESP board, compile t
 
 After the controller joins the configured Wi-Fi network, the ESPFlight Application can discover compatible controllers running ESPFlight Firmware on the local network.
 
-**Current communication version:** Protocol 2
+**Communication protocol:** ESPFlight Protocol (EFP)
+
+Use compatible firmware and application builds on a private, trusted local network. The reference control and telemetry transport is not encrypted or authenticated against hostile clients on the same network. Check official [application availability](https://espflight.com/app/) and complete the installation prerequisites before connecting.
 
 ## Repository Structure
 
@@ -116,7 +118,7 @@ ESPFlight controls real motors and flying hardware. Incorrect configuration, har
 
 Before powered flight:
 
-* Test on the bench without propellers where appropriate.
+* Complete initial bench validation without propellers before attempting flight.
 * Verify motor and propeller direction.
 * Verify IMU orientation and control directions.
 * Verify ARM / DISARM and failsafe behavior.
