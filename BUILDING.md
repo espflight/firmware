@@ -34,7 +34,7 @@ Before compiling, edit `config.h` and replace:
 #define ESPFLIGHT_WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
 ```
 
-Keep these release identity values unchanged for the v1.0.0 build:
+Keep these release identity values unchanged for the v1.0.0 build. The numeric protocol field is an internal compatibility value, not part of the EFP name:
 
 ```cpp
 #define ESPFLIGHT_FIRMWARE_VERSION "1.0.0"
@@ -43,7 +43,7 @@ Keep these release identity values unchanged for the v1.0.0 build:
 
 ## Explicit ARM / motor-off semantics
 
-Protocol v2 separates ARM state from motor power:
+ESPFlight Protocol (EFP) separates ARM state from motor power in this release:
 
 - ARM/DISARM is requested explicitly by the ESPFlight Application and acknowledged by firmware.
 - ARM requires throttle <= 1050 plus healthy link, failsafe, battery and IMU checks.

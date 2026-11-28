@@ -9,9 +9,11 @@ The published v1.0 platform baseline is:
 - ESPFlight Firmware v1.0.0
 - ESPFlight Hardware Reference v1.0
 - ESPFlight Application v1.0.0
-- ESPFlight Protocol 2
+- ESPFlight Protocol (EFP)
 
-## Protocol
+## ESPFlight Protocol (EFP)
+
+The following numeric value is a technical compatibility requirement, not a suffix of the protocol name.
 
 - `ESPFLIGHT_PROTOCOL_VERSION = 2`
 - ESPFlight Application v1.0.0 accepts protocol version 2.
@@ -75,6 +77,6 @@ When rebuilding the v1.0.0 firmware:
 3. Compile successfully for the documented ESP8266 target.
 4. Perform propeller-off bench validation on the actual hardware.
 5. Verify motor order and direction, IMU orientation, ARM/DISARM behavior, control directions, telemetry, and failsafe behavior.
-6. Use ESPFlight Application v1.0.0 for the validated v1.0 platform combination.
+6. Use the documented compatible ESPFlight Application v1.0.0 baseline only after obtaining and verifying its official APK. Stop if the official package or checksum is unavailable.
 
 Any change to flight-control logic, failsafe thresholds, motor mapping, sensor assumptions, PWM timing, protocol behavior, or hardware interfaces must be treated as a new tested variant rather than silently represented as the original v1.0.0 release.
